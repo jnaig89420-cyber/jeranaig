@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Personal Bibliography</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #050508;
+  --purple: #9b5cff;
+  --text: #eaeaf0;
+  --muted: #a1a1b3;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: radial-gradient(circle at top, #120018, var(--bg));
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1200px;
+}
+
+.container {
+  max-width: 900px;
+  padding: 3rem;
+  background: linear-gradient(145deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+  border-radius: 28px;
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255,255,255,0.15);
+  box-shadow: 0 0 60px rgba(155,92,255,0.15);
+}
+
+/* PROFILE */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+  margin-bottom: 2.5rem;
+}
+
+.profile img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--purple);
+  box-shadow: 0 0 25px rgba(155,92,255,0.6);
+}
+
+.profile h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #fff, var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.profile p {
+  color: var(--muted);
+}
+
+/* SECTIONS */
+.section {
+  margin-top: 2.2rem;
+}
+
+.section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: #d9caff;
+}
+
+.section p, .section li {
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.tag {
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(155,92,255,0.18);
+  border: 1px solid rgba(155,92,255,0.35);
+  font-size: 0.85rem;
+}
+
+.social a {
+  margin-right: 1.2rem;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- PROFILE -->
+  <div class="profile">
+    <img src="profile.jpg" alt="Profile Photo">
+    <div>
+      <h1>Jera Naig</h1>
+      <p>Student • Web Developer • Tech Enthusiast</p>
+    </div>
+  </div>
+
+  <!-- OBJECTIVE -->
+  <div class="section">
+    <h2>Objective</h2>
+    <p>
+      Students will create a single-page HTML website presenting a personal bibliography
+      that showcases basic information, hobbies, talents, interesting facts, and social
+      media accounts, while demonstrating creativity with images, links, and other
+      multimedia elements.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Basic Information</h2>
+    <p>Hello! I am Jera, passionate about Debate and story maker.</p>
+  </div>
+
+  <div class="section">
+    <h2>Hobbies</h2>
+    <ul>
+      <li>Reading</li>
+      <li>Watching movie</li>
+      <li>Gaming</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Talents</h2>
+    <div class="tags">
+      <span class="tag">Sing</span>
+      <span class="tag">Guitar</span>
+      <span class="tag">Dance</span>
+      <span class="tag">Swimming</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Interesting Facts</h2>
+    <ul>
+      <li>I enjoy hiking with friends.</li>
+      <li>I love solving technical problems and reading.</li>
+    </ul>
+  </div>
+
+  <div class="section social">
+    <h2>Social Media</h2>
+    <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+  </div>
+
+</div>
+
+</body>
+</html>
